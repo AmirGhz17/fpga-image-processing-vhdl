@@ -1,0 +1,24 @@
+# Vivado generated files - NOT needed in repo
+final/final.cache/
+final/final.hw/
+final/final.ip_user_files/
+final/final.runs/
+final/final.sim/
+final/*.jou
+final/*.log
+final/*.str
+final/final.xpr
+# image_brightness folder - older version, not included
+image_brightness/
+
+# Word temp files
+~$*.docx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
