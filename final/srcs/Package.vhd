@@ -3,7 +3,6 @@ use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;
 USE IEEE.STD_LOGIC_ARITH.ALL;
 USE IEEE.STD_LOGIC_UNSIGNED.ALL;
-
 package pack is
     function string_to_stdlogicvector(input_string : in string) return std_logic_vector;
     function stdlogicvector_to_string(input_vector : in std_logic_vector) return string;
